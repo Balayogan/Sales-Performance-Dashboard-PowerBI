@@ -38,7 +38,7 @@ This project analyzes sales performance using the Global Superstore dataset. The
 
 ## Dashboard Preview
 
-[Dashboard Overview](Dashboard_Overview.png)
+![Dashboard Overview](Dashboard_Overview.png)
 
 
 ## Dataset
